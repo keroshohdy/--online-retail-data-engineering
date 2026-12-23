@@ -1,0 +1,6 @@
+Invoice,StockCode,Description,Quantity,InvoiceDate,UnitPrice,CustomerID,Country,IsCancellation,Revenue,quarantine_reason
+A506401,B,ADJUST BAD DEBT,1,2010-04-29 13:36:00,-53594.36,,United Kingdom,False,-53594.36,unit_price_non_negative
+A516228,B,ADJUST BAD DEBT,1,2010-07-19 11:24:00,-44031.79,,United Kingdom,False,-44031.79,unit_price_non_negative
+A528059,B,ADJUST BAD DEBT,1,2010-10-20 12:04:00,-38925.87,,United Kingdom,False,-38925.87,unit_price_non_negative
+A563186,B,ADJUST BAD DEBT,1,2011-08-12 14:51:00,-11062.06,,United Kingdom,False,-11062.06,unit_price_non_negative
+A563187,B,ADJUST BAD DEBT,1,2011-08-12 14:52:00,-11062.06,,United Kingdom,False,-11062.06,unit_price_non_negative

@@ -1,0 +1,5 @@
+
+*.db
+*.parquet
+*.xlsx
+data/gold/fact_sales.csv
